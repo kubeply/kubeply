@@ -23,7 +23,7 @@ concurrency:
 jobs:
   action-contract:
     name: action contract
-    runs-on: ubuntu-22.04
+    runs-on: depot-ubuntu-24.04
     timeout-minutes: 5
     steps:
       - name: Checkout
